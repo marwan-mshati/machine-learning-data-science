@@ -1,0 +1,130 @@
+============================================================
+Hyperparameter tuning for noise = 0.1
+d=2, lambda=0.0, alpha=0.03, val_cost=0.066669, val_acc=0.9800
+d=2, lambda=0.0, alpha=0.1, val_cost=0.047313, val_acc=0.9800
+d=2, lambda=0.1, alpha=0.03, val_cost=0.080148, val_acc=0.9800
+d=2, lambda=0.1, alpha=0.1, val_cost=0.072400, val_acc=0.9800
+d=3, lambda=0.0, alpha=0.03, val_cost=0.066356, val_acc=0.9800
+d=3, lambda=0.0, alpha=0.1, val_cost=0.046287, val_acc=0.9800
+d=3, lambda=0.1, alpha=0.03, val_cost=0.079836, val_acc=0.9800
+d=3, lambda=0.1, alpha=0.1, val_cost=0.071464, val_acc=0.9800
+d=4, lambda=0.0, alpha=0.03, val_cost=0.074722, val_acc=0.9600
+d=4, lambda=0.0, alpha=0.1, val_cost=0.057510, val_acc=0.9800
+d=4, lambda=0.1, alpha=0.03, val_cost=0.083669, val_acc=0.9600
+d=4, lambda=0.1, alpha=0.1, val_cost=0.073584, val_acc=0.9800
+d=5, lambda=0.0, alpha=0.03, val_cost=0.074603, val_acc=0.9600
+d=5, lambda=0.0, alpha=0.1, val_cost=0.057963, val_acc=0.9800
+d=5, lambda=0.1, alpha=0.03, val_cost=0.083561, val_acc=0.9600
+d=5, lambda=0.1, alpha=0.1, val_cost=0.074019, val_acc=0.9800
+
+Best hyperparameters chosen from validation set:
+Best degree (d) = 3
+Best lambda (λ) = 0.0
+Best alpha (α)  = 0.1
+Best validation cost = 0.046287
+Best validation accuracy = 0.9800
+
+Final evaluation on test set after retraining on Train + Validation:
+Test cost     = 0.073520
+Test accuracy = 0.9600
+============================================================
+Hyperparameter tuning for noise = 0.05
+d=2, lambda=0.0, alpha=0.03, val_cost=0.023940, val_acc=1.0000
+d=2, lambda=0.0, alpha=0.1, val_cost=0.009196, val_acc=1.0000
+d=2, lambda=0.1, alpha=0.03, val_cost=0.036824, val_acc=1.0000
+d=2, lambda=0.1, alpha=0.1, val_cost=0.030610, val_acc=1.0000
+d=3, lambda=0.0, alpha=0.03, val_cost=0.023983, val_acc=1.0000
+d=3, lambda=0.0, alpha=0.1, val_cost=0.009174, val_acc=1.0000
+d=3, lambda=0.1, alpha=0.03, val_cost=0.036863, val_acc=1.0000
+d=3, lambda=0.1, alpha=0.1, val_cost=0.030583, val_acc=1.0000
+d=4, lambda=0.0, alpha=0.03, val_cost=0.020651, val_acc=1.0000
+d=4, lambda=0.0, alpha=0.1, val_cost=0.010973, val_acc=1.0000
+d=4, lambda=0.1, alpha=0.03, val_cost=0.028853, val_acc=1.0000
+d=4, lambda=0.1, alpha=0.1, val_cost=0.023794, val_acc=1.0000
+d=5, lambda=0.0, alpha=0.03, val_cost=0.020786, val_acc=1.0000
+d=5, lambda=0.0, alpha=0.1, val_cost=0.011126, val_acc=1.0000
+d=5, lambda=0.1, alpha=0.03, val_cost=0.028987, val_acc=1.0000
+d=5, lambda=0.1, alpha=0.1, val_cost=0.023946, val_acc=1.0000
+
+Best hyperparameters chosen from validation set:
+Best degree (d) = 3
+Best lambda (λ) = 0.0
+Best alpha (α)  = 0.1
+Best validation cost = 0.009174
+Best validation accuracy = 1.0000
+
+Final evaluation on test set after retraining on Train + Validation:
+Test cost     = 0.009590
+Test accuracy = 1.0000
+============================================================
+Hyperparameter tuning for noise = 0.15
+d=2, lambda=0.0, alpha=0.03, val_cost=0.152249, val_acc=0.9200
+d=2, lambda=0.0, alpha=0.1, val_cost=0.146391, val_acc=0.9200
+d=2, lambda=0.1, alpha=0.03, val_cost=0.163224, val_acc=0.9200
+d=2, lambda=0.1, alpha=0.1, val_cost=0.163549, val_acc=0.9200
+d=3, lambda=0.0, alpha=0.03, val_cost=0.152847, val_acc=0.9200
+d=3, lambda=0.0, alpha=0.1, val_cost=0.146307, val_acc=0.9200
+d=3, lambda=0.1, alpha=0.03, val_cost=0.163906, val_acc=0.9200
+d=3, lambda=0.1, alpha=0.1, val_cost=0.164257, val_acc=0.9200
+d=4, lambda=0.0, alpha=0.03, val_cost=0.163812, val_acc=0.9200
+d=4, lambda=0.0, alpha=0.1, val_cost=0.157032, val_acc=0.9200
+d=4, lambda=0.1, alpha=0.03, val_cost=0.171199, val_acc=0.9200
+d=4, lambda=0.1, alpha=0.1, val_cost=0.168795, val_acc=0.9200
+d=5, lambda=0.0, alpha=0.03, val_cost=0.163872, val_acc=0.9200
+d=5, lambda=0.0, alpha=0.1, val_cost=0.156663, val_acc=0.9200
+d=5, lambda=0.1, alpha=0.03, val_cost=0.171325, val_acc=0.9200
+d=5, lambda=0.1, alpha=0.1, val_cost=0.168725, val_acc=0.9200
+
+Best hyperparameters chosen from validation set:
+Best degree (d) = 3
+Best lambda (λ) = 0.0
+Best alpha (α)  = 0.1
+Best validation cost = 0.146307
+Best validation accuracy = 0.9200
+
+Final evaluation on test set after retraining on Train + Validation:
+Test cost     = 0.241899
+Test accuracy = 0.9300
+============================================================
+Hyperparameter tuning for noise = 0.25
+d=2, lambda=0.0, alpha=0.03, val_cost=0.319837, val_acc=0.8800
+d=2, lambda=0.0, alpha=0.1, val_cost=0.318790, val_acc=0.8800
+d=2, lambda=0.1, alpha=0.03, val_cost=0.324062, val_acc=0.8800
+d=2, lambda=0.1, alpha=0.1, val_cost=0.323234, val_acc=0.8800
+d=3, lambda=0.0, alpha=0.03, val_cost=0.325608, val_acc=0.8800
+d=3, lambda=0.0, alpha=0.1, val_cost=0.327018, val_acc=0.8800
+d=3, lambda=0.1, alpha=0.03, val_cost=0.330094, val_acc=0.8900
+d=3, lambda=0.1, alpha=0.1, val_cost=0.331982, val_acc=0.8800
+d=4, lambda=0.0, alpha=0.03, val_cost=0.322646, val_acc=0.8900
+d=4, lambda=0.0, alpha=0.1, val_cost=0.327217, val_acc=0.8800
+d=4, lambda=0.1, alpha=0.03, val_cost=0.325994, val_acc=0.8900
+d=4, lambda=0.1, alpha=0.1, val_cost=0.332154, val_acc=0.8800
+d=5, lambda=0.0, alpha=0.03, val_cost=0.324731, val_acc=0.8800
+d=5, lambda=0.0, alpha=0.1, val_cost=0.330573, val_acc=0.8800
+d=5, lambda=0.1, alpha=0.03, val_cost=0.328321, val_acc=0.8800
+d=5, lambda=0.1, alpha=0.1, val_cost=0.335820, val_acc=0.8800
+
+Best hyperparameters chosen from validation set:
+Best degree (d) = 2
+Best lambda (λ) = 0.0
+Best alpha (α)  = 0.1
+Best validation cost = 0.318790
+Best validation accuracy = 0.8800
+
+Final evaluation on test set after retraining on Train + Validation:
+Test cost     = 0.473803
+Test accuracy = 0.8200
+
+============================================================
+Noise Analysis Summary
+============================================================
+Noise	Best d	Best λ	Best α	Val Acc	Test Acc
+0.05	3	0.0	0.1	1.0000	1.0000
+0.15	3	0.0	0.1	0.9200	0.9300
+0.25	2	0.0	0.1	0.8800	0.8200
+
+Comment on noise effect:
+As the noise increases, the classes overlap more and classification becomes harder.
+For low noise, a higher polynomial degree can fit the circular pattern well.
+For higher noise, very high degrees may overfit noisy points,
+so a smaller degree or stronger regularization usually becomes better.
