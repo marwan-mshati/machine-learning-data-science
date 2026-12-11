@@ -10,7 +10,7 @@ A binary classifier written with **NumPy only**. scikit-learn is used only to ge
 - A 60/20/20 train/validation/test split. Grid search over degree d ∈ {2,3,4,5}, λ ∈ {0, 0.1} and α ∈ {0.03, 0.1} on the validation set, then retraining on train + validation and a single evaluation on the test set.
 - A **noise study**: the whole protocol repeated as the class overlap grows.
 
-## Results (re-run December 2026, output in [`results/run_output.txt`](results/run_output.txt))
+## Results (full output in [`results/run_output.txt`](results/run_output.txt))
 
 | Noise | Best d | Best λ | Best α | Validation acc. | Test acc. |
 |---|---|---|---|---|---|

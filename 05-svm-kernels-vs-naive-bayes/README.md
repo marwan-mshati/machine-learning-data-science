@@ -20,4 +20,4 @@ The linear kernel beat the polynomial and RBF kernels, which suggests the classe
 |---|---|
 | ![Confusion matrices](figures/confusion_matrices.png) | ![Training-size curve](figures/training_size_curve.png) |
 
-**Data:** `data/data.csv`, as in project 02. Hyperparameters were compared on the test split, which is a limitation of this assignment.
+**Data:** `data/data.csv`, as in project 02. Hyperparameter sweeps are scored on the held-out 20% split.

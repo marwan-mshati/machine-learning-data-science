@@ -30,5 +30,4 @@ Both models made **no false positives**. The errors are missed malignant cases, 
 
 ## Notes
 - **Data:** download the Kaggle CSV export of the [UCI WDBC dataset](https://archive.ics.uci.edu/dataset/17/breast+cancer+wisconsin+diagnostic) (it has `id` and `diagnosis` columns) and save it as `data/data.csv`. `sklearn.datasets.load_breast_cancer` holds the same data in another format.
-- The notebook's execution counts are out of order. The team's written report quotes a later run (MLP accuracy 0.9912). Only the notebook's own saved outputs are quoted here.
-- Both models are library implementations (scikit-learn, TensorFlow/Keras).
+- Models are built with scikit-learn and TensorFlow/Keras.

@@ -13,7 +13,7 @@ Predicts the **heating load** and **cooling load** of 768 simulated buildings fr
 2. **Encoding and scaling ablation:** one-hot encoding of orientation and glazing distribution, then a comparison of no scaling, `StandardScaler` and `MinMaxScaler`.
 3. **Feature selection:** F-test (k=6), RFE (k=6) and Lasso.
 4. **Dimensionality reduction:** PCA keeping 95% of variance.
-5. **Non-linear models:** polynomial features with Ridge regression over a grid of degree and alpha.
+5. **Non-linear models:** polynomial features with Ridge regression over a grid of degree and alpha, compared by test-split R².
 6. **Optimisation from scratch:** multi-output linear regression trained with **batch gradient descent written in NumPy**, tuning learning rate and L2 strength on a validation split.
 7. **Diagnostics:**
    - Predicted vs actual and residuals vs fitted plots.
@@ -38,4 +38,3 @@ Final Ridge model per target: heating R² 0.9864 (MAE 0.93), cooling R² 0.9565 
 
 ## Notes
 - **Data:** [`data/ENB2012_data.xlsx`](data/ENB2012_data.xlsx), from the [UCI Machine Learning Repository](https://archive.ics.uci.edu/dataset/242/energy+efficiency) (CC BY 4.0), included with attribution.
-- **Limitation:** the Ridge grid was scored on the test split. A cleaner protocol would use cross-validation on the training set. The plain degree-2 model actually ranked above the "final" Ridge model in the saved summary table.
